@@ -1,0 +1,57 @@
+site_name: Thief II Wiki
+site_url: https://aftonstjarna.github.io/Thief-2-Wiki/
+repo_url: https://github.com/Aftonstjarna/Thief-2-Wiki
+repo_name: Aftonstjarna/Thief-2-Wiki
+edit_uri: wiki/
+docs_dir: docs
+site_dir: site
+
+theme:
+  name: material
+  font:
+    text: IBM Plex Sans
+    code: IBM Plex Mono
+  favicon: images/mechanist-eye.svg
+  logo: images/mechanist-eye.svg
+  palette:
+    - scheme: slate
+      primary: black
+      accent: amber
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+    - scheme: default
+      primary: black
+      accent: amber
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+  features:
+    - navigation.instant
+    - navigation.tracking
+    - navigation.top
+    - navigation.indexes
+    - search.suggest
+    - search.highlight
+    - toc.follow
+    - toc.integrate
+    - content.action.view
+
+plugins:
+  - search
+
+markdown_extensions:
+  - tables
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+  - attr_list
+  - toc:
+      permalink: true
+
+extra_javascript:
+  - https://unpkg.com/tablesort@5.3.0/dist/tablesort.min.js
+  - javascripts/tables.js
+
+extra_css:
+  - stylesheets/extra.css

@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" width="96" height="96">
+  <!-- Mechanist brass gear & mechanical eye emblem -->
+  <defs>
+    <radialGradient id="t2-lens" cx="46%" cy="44%" r="54%">
+      <stop offset="0%" stop-color="#f7e4a6"/>
+      <stop offset="38%" stop-color="#e8c56b"/>
+      <stop offset="72%" stop-color="#a87c29"/>
+      <stop offset="100%" stop-color="#2b1e08"/>
+    </radialGradient>
+    <linearGradient id="t2-brass" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e2c278"/>
+      <stop offset="48%" stop-color="#c9a24b"/>
+      <stop offset="100%" stop-color="#8f6c27"/>
+    </linearGradient>
+    <linearGradient id="t2-steel" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#3a4047"/>
+      <stop offset="50%" stop-color="#14171b"/>
+      <stop offset="100%" stop-color="#090a0c"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Smoked-iron housing plate -->
+  <circle cx="48" cy="48" r="44" fill="#0d0f12" stroke="#757b82" stroke-width="2"/>
+
+  <!-- 12-tooth antique-brass Mechanist cog ring -->
+  <g transform="translate(48,48)">
+    <g fill="url(#t2-brass)" stroke="#3d2e10" stroke-width="0.9">
+      <rect x="-5" y="-40" width="10" height="12" transform="rotate(0)"/>
+      <rect x="-5" y="-40" width="10" height="12" transform="rotate(30)"/>
+      <rect x="-5" y="-40" width="10" height="12" transform="rotate(60)"/>
+      <rect x="-5" y="-40" width="10" height="12" transform="rotate(90)"/>
+      <rect x="-5" y="-40" width="10" height="12" transform="rotate(120)"/>
+      <rect x="-5" y="-40" width="10" height="12" transform="rotate(150)"/>
+      <rect x="-5" y="-40" width="10" height="12" transform="rotate(180)"/>
+      <rect x="-5" y="-40" width="10" height="12" transform="rotate(210)"/>
+      <rect x="-5" y="-40" width="10" height="12" transform="rotate(240)"/>
+      <rect x="-5" y="-40" width="10" height="12" transform="rotate(270)"/>
+      <rect x="-5" y="-40" width="10" height="12" transform="rotate(300)"/>
+      <rect x="-5" y="-40" width="10" height="12" transform="rotate(330)"/>
+    </g>
+
+    <!-- Main brass bevel ring -->
+    <circle r="31.5" fill="url(#t2-brass)" stroke="#3d2e10" stroke-width="1.2"/>
+    <circle r="24" fill="url(#t2-steel)" stroke="#8f6c27" stroke-width="1.4"/>
+
+    <!-- Rivet accents -->
+    <g fill="#e2c278" stroke="#3d2e10" stroke-width="0.5">
+      <circle cx="0" cy="-27.8" r="1.4"/>
+      <circle cx="24.1" cy="-13.9" r="1.4"/>
+      <circle cx="24.1" cy="13.9" r="1.4"/>
+      <circle cx="0" cy="27.8" r="1.4"/>
+      <circle cx="-24.1" cy="13.9" r="1.4"/>
+      <circle cx="-24.1" cy="-13.9" r="1.4"/>
+    </g>
+
+    <!-- Mechanical shutter aperture blades -->
+    <g fill="#191d22" stroke="#586068" stroke-width="0.9">
+      <polygon points="0,-22 15,-14 7,-5 -4,-13"/>
+      <polygon points="22,-4 15,14 6,7 12,-6"/>
+      <polygon points="0,22 -15,14 -7,5 4,13"/>
+      <polygon points="-22,4 -15,-14 -6,-7 -12,6"/>
+    </g>
+
+    <!-- Glowing mechanical eye lens -->
+    <circle r="13.5" fill="url(#t2-lens)" stroke="#c9a24b" stroke-width="1.3"/>
+    <circle r="5.2" fill="#181207" stroke="#8f6c27" stroke-width="0.9"/>
+    <circle cx="-4.2" cy="-4.5" r="2.8" fill="#f7e4a6" opacity="0.88"/>
+    <circle cx="3.8" cy="4.2" r="1.2" fill="#f7e4a6" opacity="0.45"/>
+
+    <!-- Fine brass reticle ticks -->
+    <g stroke="#3d2e10" stroke-width="0.9" opacity="0.7">
+      <line x1="-13.5" y1="0" x2="-9" y2="0"/>
+      <line x1="9" y1="0" x2="13.5" y2="0"/>
+      <line x1="0" y1="-13.5" x2="0" y2="-9"/>
+      <line x1="0" y1="9" x2="0" y2="13.5"/>
+    </g>
+  </g>
+</svg>
