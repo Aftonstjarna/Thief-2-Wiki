@@ -1,0 +1,713 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Taste · Thief II Wiki Candidates</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=IBM+Plex+Sans:wght@400;600&family=IM+Fell+English:ital@0;1&family=Marcellus+SC&display=swap">
+<style>
+  /* Dark canvas ground suited to a #000000 source. */
+  :root {
+    --canvas: #141414;
+    --canvas-ink: #8a8a8a;
+    --canvas-ink-strong: #ededed;
+    --canvas-panel: rgba(28, 28, 28, .92);
+    --canvas-line: rgba(255, 255, 255, .1);
+  }
+  /* Taste values, named by role. Pieces lift together from here. */
+  :root {
+    --taste-ground: #000000;
+    --taste-bevel-hi: #a88979;
+    --taste-bevel-mid: #807055;
+    --taste-bevel-lo: #43362a;
+    --taste-ink: #ebecd7;
+    --taste-accent: #65a63b;
+    --taste-accent-hi: #9be05c;
+    --taste-paper: #ccc4b1;
+    --taste-paper-ink: #26231f;
+    --taste-ribbon: #945f96;
+    --taste-display: 'Marcellus SC', Georgia, serif;
+    --taste-sans: 'IBM Plex Sans', system-ui, sans-serif;
+  }
+</style>
+<script src="canvas.js"></script>
+</head>
+<body>
+<!--
+TASTE · THIEF II WIKI CANDIDATES
+Source:   8 uploaded screenshots (1920x1080 x7, 515x385 x1) tiled into 1920x540 source.jpg · captured 2026-12-26
+          source.jpg is the reference: not committed, remove it before sharing
+          Colours & shares measured via ffmpeg + Python; radii & spacing marked ≈ (read by eye without Chrome).
+Feels:    Victorian bronze-bevel vault and ink-on-vellum folio; pitch wells, phosphor-green actions, royal-plum ribbons
+Rules:    - Dark mode: #000000 wells (≈55%) inside 4-layer bronze bevels (#a88979/#807055/#43362a), #ebecd7 ink, #65a63b actions
+          - Light folio: #ccc4b1 sage vellum or #c0ae80 scroll, #26231f iron-gall ink, #945f96 ribbon gutter, #666925 rules
+          - Type: Marcellus SC 26/32 headings (+0.07em), IM Fell English 17/26 lore, IBM Plex Sans 15/24 prose, Mono 13px data
+          - Chrome: ≈14-18px rounded bronze tubes (≈4px step rings), ≈10-14px pill buttons, 0ms instant state snap on controls
+          - Map & accent tags: #c5c2f6 room wash and #e1e1a7 active callout highlight kept under 15% of surface area
+Swaps:    Retail menu small-caps bitmap -> Marcellus SC; calligraphic book script -> IM Fell English; prose/data -> IBM Plex Sans & Mono (SIL OFL)
+Avoid:    cold pure white #ffffff text, flat grey modern cards, neon cyan/blue accents, soft drop shadows on dark wells, slow hover fades
+-->
+
+<!-- 1. SOURCE -->
+<template id="source" data-name="Source · 8 reference screens (1920×540 sheet)" data-w="720">
+  <style>
+    :host { display: block; background: var(--taste-ground); color: var(--taste-ink); font: 400 13px/18px var(--taste-sans); border: 1px solid var(--taste-bevel-lo); }
+    .wrap { padding: 20px; }
+    img { display: block; width: 100%; height: auto; border: 1px solid var(--taste-bevel-mid); border-radius: 4px; }
+    .meta { margin-top: 10px; font-size: 12px; color: #a79e8d; line-height: 17px; }
+  </style>
+  <div class="wrap">
+    <img src="source.jpg" alt="4x2 contact sheet of eight reference screenshots showing debrief frame, floorplan map, handwritten letter, loadout ledger, scroll, occult tome, moonlit skyline, and ribboned journal">
+    <div class="meta">4×2 contact sheet (1920×540) · Top row: debrief summary, floorplan map, handwritten note, loadout grid · Bottom row: parchment scroll, illustrated tome, night skyline, ribboned journal</div>
+  </div>
+</template>
+
+<!-- 2. PALETTE -->
+<template id="palette" data-name="Palette · dark bronze vault and light parchment folio" data-w="680">
+  <style>
+    :host { display: block; background: var(--taste-ground); color: var(--taste-ink); font: 400 13px/18px var(--taste-sans); border: 1px solid var(--taste-bevel-lo); }
+    .wrap { padding: 24px 26px; }
+    .label { font: 400 11px/16px 'IBM Plex Mono', monospace; letter-spacing: .08em; text-transform: uppercase; color: var(--taste-bevel-hi); margin: 0 0 8px; }
+    .label + .strip { margin-bottom: 16px; }
+    .strip { display: flex; height: 68px; border-radius: 6px; overflow: hidden; border: 1px solid var(--taste-bevel-mid); }
+    .strip.gap { margin-top: 22px; }
+    .keys { display: grid; grid-template-columns: repeat(auto-fill, minmax(146px, 1fr)); gap: 12px 16px; margin-top: 14px; }
+    .key { display: flex; gap: 9px; align-items: flex-start; }
+    .key i { flex-shrink: 0; display: block; width: 16px; height: 16px; margin-top: 2px; border-radius: 3px; border: 1px solid rgba(255,255,255,.2); }
+    .hex { color: var(--taste-ink); font: 600 12px/16px 'IBM Plex Mono', monospace; font-variant-numeric: tabular-nums; }
+    .role { color: #9c9485; font-size: 11px; line-height: 15px; }
+  </style>
+  <div class="wrap">
+    <p class="label">Dark menu &amp; ledger chrome</p>
+    <div class="strip">
+      <div style="flex:55;background:#000000"></div>
+      <div style="flex:16;background:#43362a"></div>
+      <div style="flex:13;background:#807055"></div>
+      <div style="flex:8;background:#a88979"></div>
+      <div style="flex:4;background:#ebecd7"></div>
+      <div style="flex:3;background:#65a63b"></div>
+      <div style="flex:1;background:#9be05c"></div>
+    </div>
+    <div class="keys">
+      <div class="key"><i style="background:#000000"></i><div><div class="hex">#000000</div><div class="role">recessed well · ≈55%</div></div></div>
+      <div class="key"><i style="background:#43362a"></i><div><div class="hex">#43362a</div><div class="role">bevel shadow · ≈16%</div></div></div>
+      <div class="key"><i style="background:#807055"></i><div><div class="hex">#807055</div><div class="role">bronze tube mid · ≈13%</div></div></div>
+      <div class="key"><i style="background:#a88979"></i><div><div class="hex">#a88979</div><div class="role">bronze rim hi · ≈8%</div></div></div>
+      <div class="key"><i style="background:#ebecd7"></i><div><div class="hex">#ebecd7</div><div class="role">warm cream ink · ≈4%</div></div></div>
+      <div class="key"><i style="background:#65a63b"></i><div><div class="hex">#65a63b</div><div class="role">action green · ≈3%</div></div></div>
+      <div class="key"><i style="background:#9be05c"></i><div><div class="hex">#9be05c</div><div class="role">hover/focus snap · ≈1%</div></div></div>
+    </div>
+
+    <p class="label" style="margin-top:24px">Light journal, scroll &amp; drafted map folio</p>
+    <div class="strip">
+      <div style="flex:36;background:#ccc4b1"></div>
+      <div style="flex:22;background:#c0ae80"></div>
+      <div style="flex:12;background:#e1baa6"></div>
+      <div style="flex:12;background:#c5c2f6"></div>
+      <div style="flex:6;background:#e1e1a7"></div>
+      <div style="flex:5;background:#666925"></div>
+      <div style="flex:4;background:#945f96"></div>
+      <div style="flex:3;background:#26231f"></div>
+    </div>
+    <div class="keys">
+      <div class="key"><i style="background:#ccc4b1"></i><div><div class="hex">#ccc4b1</div><div class="role">sage journal paper · ≈36%</div></div></div>
+      <div class="key"><i style="background:#c0ae80"></i><div><div class="hex">#c0ae80</div><div class="role">ochre scroll · ≈22%</div></div></div>
+      <div class="key"><i style="background:#e1baa6"></i><div><div class="hex">#e1baa6</div><div class="role">rose-sepia tome · ≈12%</div></div></div>
+      <div class="key"><i style="background:#c5c2f6"></i><div><div class="hex">#c5c2f6</div><div class="role">map room wash · ≈12%</div></div></div>
+      <div class="key"><i style="background:#e1e1a7"></i><div><div class="hex">#e1e1a7</div><div class="role">active highlight · ≈6%</div></div></div>
+      <div class="key"><i style="background:#666925"></i><div><div class="hex">#666925</div><div class="role">olive drafting ink · ≈5%</div></div></div>
+      <div class="key"><i style="background:#945f96"></i><div><div class="hex">#945f96</div><div class="role">silk bookmark · ≈4%</div></div></div>
+      <div class="key"><i style="background:#26231f"></i><div><div class="hex">#26231f</div><div class="role">iron-gall text · ≈3%</div></div></div>
+    </div>
+  </div>
+</template>
+
+<!-- 3. FONTS -->
+<template id="fonts" data-name="Fonts · display small-caps, book italic, body and mono" data-w="640">
+  <style>
+    :host { display: block; background: var(--taste-ground); color: var(--taste-ink); font-family: var(--taste-sans); border: 1px solid var(--taste-bevel-lo); }
+    .grid { display: grid; grid-template-columns: 1fr 1fr; }
+    .cell { padding: 20px 22px; border-right: 1px solid #231e19; border-bottom: 1px solid #231e19; }
+    .cell:nth-child(even) { border-right: 0; }
+    .cell:nth-last-child(-n+2) { border-bottom: 0; }
+    .aa { font-size: 56px; line-height: .95; color: var(--taste-ink); margin-bottom: 8px; }
+    .set { font-size: 11px; line-height: 16px; color: #9c9485; word-break: break-all; margin-bottom: 12px; }
+    .role { font-size: 13px; color: var(--taste-accent); margin-bottom: 4px; }
+    .meta { font: 400 11px/16px 'IBM Plex Mono', monospace; color: #8c8476; }
+  </style>
+  <div class="grid">
+    <div class="cell">
+      <div class="aa" style="font-family:var(--taste-display);letter-spacing:.05em">Aa</div>
+      <div class="set" style="font-family:var(--taste-display)">ABCDEFGHIJKLMNOPQRSTUVWXYZ 0123456789</div>
+      <div class="role" style="font-family:var(--taste-display)">400 · Headings, buttons &amp; ledgers</div>
+      <div class="meta">Marcellus SC (SIL OFL) · swaps bitmap menu small-caps</div>
+    </div>
+    <div class="cell">
+      <div class="aa" style="font-family:'IM Fell English',Georgia,serif;font-style:italic">Aa</div>
+      <div class="set" style="font-family:'IM Fell English',Georgia,serif;font-style:italic">abcdefghijklmnopqrstuvwxyz 0123456789</div>
+      <div class="role" style="font-family:'IM Fell English',Georgia,serif;font-style:italic;color:var(--taste-paper)">400 / italic · Letters, notes &amp; epigraphs</div>
+      <div class="meta">IM Fell English (SIL OFL) · swaps calligraphic book script</div>
+    </div>
+    <div class="cell">
+      <div class="aa" style="font-family:var(--taste-sans);font-weight:600">Aa</div>
+      <div class="set" style="font-family:var(--taste-sans)">ABCDEFGHIJKLMNOPQRSTUVWXYZ abcdefghijklmnopqrstuvwxyz 0123456789</div>
+      <div class="role">400 / 600 · Walkthrough prose &amp; nav items</div>
+      <div class="meta">IBM Plex Sans (SIL OFL) · clean reading on long guides</div>
+    </div>
+    <div class="cell">
+      <div class="aa" style="font-family:'IBM Plex Mono',monospace;font-weight:600;letter-spacing:-.02em">Aa</div>
+      <div class="set" style="font-family:'IBM Plex Mono',monospace">0123456789 #0413 400g 04:20</div>
+      <div class="role">400 / 600 · Loot totals, IDs &amp; technical tables</div>
+      <div class="meta">IBM Plex Mono (SIL OFL) · tabular alignment in ledgers</div>
+    </div>
+  </div>
+</template>
+
+<!-- 4. TYPE SCALE -->
+<template id="type-scale" data-name="Type scale · heading to tabular datum" data-w="700">
+  <style>
+    :host { display: block; background: var(--taste-ground); color: var(--taste-ink); font-family: var(--taste-sans); border: 1px solid var(--taste-bevel-lo); }
+    .row { display: grid; grid-template-columns: 1fr 228px; align-items: baseline; gap: 18px; padding: 13px 26px; border-top: 1px solid #211c17; }
+    .row:first-child { border-top: 0; padding-top: 22px; }
+    .row:last-child { padding-bottom: 22px; }
+    .label { font: 400 11px/16px 'IBM Plex Mono', monospace; color: #9c9485; font-variant-numeric: tabular-nums; }
+  </style>
+  <div class="row">
+    <span style="font:400 32px/36px var(--taste-display);letter-spacing:.07em">Clocktower Ledger</span>
+    <span class="label">display · 400 · 32/36 · +0.07em</span>
+  </div>
+  <div class="row">
+    <span style="font:400 22px/28px var(--taste-display);letter-spacing:.05em;color:#d9dac2">Harbor Ward Passages</span>
+    <span class="label">section · 400 · 22/28 · +0.05em</span>
+  </div>
+  <div class="row">
+    <span style="font:italic 400 18px/26px 'IM Fell English',Georgia,serif;color:var(--taste-paper)">Keep the brass lantern shuttered past midnight.</span>
+    <span class="label">folio quote · italic · 18/26 · 0</span>
+  </div>
+  <div class="row">
+    <span style="font:400 15px/24px var(--taste-sans);color:#d7d5c2">Slide the iron latch beside the cistern wall to uncover the narrow loft staircase.</span>
+    <span class="label">body · 400 · 15/24 · 0</span>
+  </div>
+  <div class="row">
+    <span style="font:400 15px/20px var(--taste-display);letter-spacing:.06em;color:var(--taste-accent)">Review Objectives</span>
+    <span class="label">action · 400 · 15/20 · +0.06em</span>
+  </div>
+  <div class="row">
+    <span style="font:600 13px/18px 'IBM Plex Mono',monospace;font-variant-numeric:tabular-nums;color:var(--taste-bevel-hi)">350g · Sector 04 · Entry #218</span>
+    <span class="label">datum · 600 · 13/18 · tabular</span>
+  </div>
+</template>
+
+<!-- 5. SIGNATURE -->
+<template id="signature" data-name="Signature · concentric bronze-bevel ledger and gaslamp" data-w="880">
+  <style>
+    :host { display: block; background: #140f0c; color: var(--taste-ink); font-family: var(--taste-display); overflow: hidden; }
+    .scene {
+      position: relative;
+      padding: 26px 86px 26px 32px;
+      background:
+        radial-gradient(280px 360px at 94% 44%, rgba(255, 240, 196, .22) 0%, rgba(168, 137, 121, .08) 42%, transparent 72%),
+        linear-gradient(135deg, #2b1e19 0%, #19110e 55%, #2a1e18 100%);
+    }
+    .outer-frame {
+      position: relative;
+      border-radius: 18px;
+      padding: 5px;
+      background: linear-gradient(180deg, #b89886 0%, #6f5a47 38%, #3c2f24 72%, #8e7561 100%);
+      border: 1px solid #241913;
+    }
+    .mid-ring {
+      border-radius: 14px;
+      padding: 5px;
+      background: linear-gradient(180deg, #3b2e23 0%, #807055 46%, #4a3a2d 100%);
+      border: 1px solid #2b2119;
+    }
+    .inner-ring {
+      border-radius: 10px;
+      padding: 3px;
+      background: linear-gradient(180deg, #cfa894 0%, #6e5a47 50%, #3a2d23 100%);
+    }
+    .well {
+      background: #000000;
+      border-radius: 8px;
+      padding: 20px 26px 22px;
+      border: 1px solid #1e1813;
+    }
+    .well h2 {
+      margin: 0 0 12px;
+      text-align: center;
+      font: 400 21px/26px var(--taste-display);
+      letter-spacing: .08em;
+      color: #f6f6e6;
+    }
+    .stats {
+      margin: 0;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 4px 28px;
+      font: 400 14px/22px var(--taste-display);
+      letter-spacing: .04em;
+      color: var(--taste-ink);
+    }
+    .stats div { display: flex; justify-content: space-between; gap: 10px; border-bottom: 1px solid rgba(128,112,85,.18); padding: 2px 0; }
+    .stats span { color: #b7ad9b; }
+    .stats strong { font-weight: 400; color: #f6f6e6; font-variant-numeric: tabular-nums; }
+    .totals {
+      margin-top: 14px;
+      padding-top: 10px;
+      border-top: 1px solid rgba(168,137,121,.28);
+      font: 400 13px/21px var(--taste-display);
+      letter-spacing: .05em;
+      color: #d7d6c0;
+    }
+    .actions {
+      display: grid;
+      grid-template-columns: 1fr 1.35fr 1fr;
+      gap: 12px;
+      margin-top: 12px;
+    }
+    .pill-wrap {
+      border-radius: 12px;
+      padding: 3px;
+      background: linear-gradient(180deg, #b59583 0%, #5b4839 58%, #32261e 100%);
+      border: 1px solid #201610;
+    }
+    .pill {
+      display: block;
+      width: 100%;
+      border: 1px solid #6b5746;
+      border-radius: 9px;
+      background: #000000;
+      color: var(--taste-accent);
+      font: 400 16px/34px var(--taste-display);
+      letter-spacing: .07em;
+      cursor: pointer;
+      padding: 0 12px;
+    }
+    .pill:hover, .pill:focus-visible { color: var(--taste-accent-hi); border-color: var(--taste-accent); outline: none; }
+    .pill:active { background: #0c1408; }
+    .lamp {
+      position: absolute;
+      right: 12px;
+      top: 18px;
+      width: 68px;
+      height: 310px;
+      pointer-events: none;
+    }
+  </style>
+  <div class="scene">
+    <div class="outer-frame">
+      <div class="mid-ring">
+        <div class="inner-ring">
+          <div class="well">
+            <h2>Harbor Quarter Survey</h2>
+            <div class="stats">
+              <div><span>Difficulty</span><strong>Expert</strong></div>
+              <div><span>Hidden Alcoves</span><strong>3 of 4</strong></div>
+              <div><span>Survey Time</span><strong>1 Hr 42 Min</strong></div>
+              <div><span>Locks Checked</span><strong>8</strong></div>
+              <div><span>Valuables Logged</span><strong>1,420g</strong></div>
+              <div><span>Keys Catalogued</span><strong>6</strong></div>
+              <div><span>Coded Keypads</span><strong>2</strong></div>
+              <div><span>Upper Skylights</span><strong>5</strong></div>
+            </div>
+            <div class="totals">
+              Ledger Totals · 11 Entries Indexed · 14,880g Documented · 18 Footnotes Verified
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="actions">
+      <div class="pill-wrap"><button class="pill" type="button">Index</button></div>
+      <div class="pill-wrap"><button class="pill" type="button">Continue Reading</button></div>
+      <div class="pill-wrap"><button class="pill" type="button">Secrets</button></div>
+    </div>
+
+    <svg class="lamp" viewBox="0 0 68 310" aria-hidden="true">
+      <defs>
+        <radialGradient id="gas-glow" cx="50%" cy="50%" r="50%">
+          <stop offset="0%" stop-color="#fffef0"/>
+          <stop offset="45%" stop-color="#e9e4b4"/>
+          <stop offset="100%" stop-color="#5d6340" stop-opacity="0"/>
+        </radialGradient>
+        <linearGradient id="post-metal" x1="0%" y1="0%" x2="100%" y2="0%">
+          <stop offset="0%" stop-color="#221e1b"/>
+          <stop offset="42%" stop-color="#6b6258"/>
+          <stop offset="70%" stop-color="#352f2a"/>
+          <stop offset="100%" stop-color="#171412"/>
+        </linearGradient>
+      </defs>
+      <circle cx="34" cy="96" r="32" fill="url(#gas-glow)" opacity="0.55"/>
+      <polygon points="34,18 40,34 28,34" fill="#3a332d" stroke="#181412"/>
+      <polygon points="10,48 58,48 44,34 24,34" fill="#463d35" stroke="#1d1815"/>
+      <polygon points="14,50 54,50 47,128 21,128" fill="#1d221c" stroke="#7d7263" stroke-width="2"/>
+      <polygon points="20,56 48,56 43,122 25,122" fill="#f7f5dc"/>
+      <ellipse cx="34" cy="92" rx="9" ry="18" fill="#ffffff" opacity="0.9"/>
+      <line x1="34" y1="50" x2="34" y2="128" stroke="#474139" stroke-width="2"/>
+      <rect x="20" y="128" width="28" height="10" rx="2" fill="url(#post-metal)"/>
+      <rect x="26" y="138" width="16" height="168" fill="url(#post-metal)"/>
+      <rect x="22" y="150" width="24" height="5" rx="2" fill="#5e544b"/>
+    </svg>
+  </div>
+</template>
+
+<!-- 6. BUTTON -->
+<template id="button" data-name="Button · bronze-bevel pill and arrow states" data-w="620">
+  <style>
+    :host { display: block; background: #140f0c; color: var(--taste-ink); font-family: var(--taste-sans); border: 1px solid var(--taste-bevel-lo); }
+    .wrap { padding: 24px 26px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px 14px; }
+    .item { display: flex; flex-direction: column; gap: 6px; align-items: stretch; }
+    .cap { font: 400 11px/14px 'IBM Plex Mono', monospace; color: #9c9485; text-align: center; }
+    .ring {
+      border-radius: 12px;
+      padding: 3px;
+      background: linear-gradient(180deg, #b59583 0%, #5b4839 58%, #32261e 100%);
+      border: 1px solid #201610;
+    }
+    .btn {
+      width: 100%;
+      border-radius: 9px;
+      border: 1px solid #6b5746;
+      background: #000000;
+      color: var(--taste-accent);
+      font: 400 15px/34px var(--taste-display);
+      letter-spacing: .06em;
+      cursor: pointer;
+      padding: 0 10px;
+    }
+    .btn:hover, .btn.is-hover { color: var(--taste-accent-hi); border-color: var(--taste-accent); }
+    .btn:active, .btn.is-press { color: #d8f79c; background: #0e1709; border-color: var(--taste-accent-hi); }
+    .btn:focus-visible, .btn.is-focus { color: var(--taste-accent-hi); outline: 2px solid var(--taste-accent-hi); outline-offset: 2px; }
+    .btn.is-selected { color: #ebecd7; background: #17210f; border-color: var(--taste-accent); }
+    .btn:disabled { color: #615c51; border-color: #362e27; cursor: not-allowed; }
+    .arrows { grid-column: 1 / -1; display: flex; align-items: center; justify-content: center; gap: 18px; padding-top: 8px; border-top: 1px solid #2d241c; }
+    .sq {
+      width: 44px; height: 38px;
+      border-radius: 8px; padding: 3px;
+      background: linear-gradient(180deg, #a88979 0%, #4a3a2d 100%);
+      display: grid;
+    }
+    .sq button {
+      border: 1px solid #59483b; border-radius: 5px; background: #000000; color: var(--taste-accent);
+      cursor: pointer; display: grid; place-items: center; font-size: 13px;
+    }
+    .sq button:hover, .sq button:focus-visible { color: var(--taste-accent-hi); border-color: var(--taste-accent); outline: none; }
+    .sq button:active { background: #0f180a; }
+  </style>
+  <div class="wrap">
+    <div class="item"><div class="ring"><button class="btn" type="button">Goals</button></div><span class="cap">rest</span></div>
+    <div class="item"><div class="ring"><button class="btn is-hover" type="button">Goals</button></div><span class="cap">hover</span></div>
+    <div class="item"><div class="ring"><button class="btn is-press" type="button">Goals</button></div><span class="cap">press</span></div>
+    <div class="item"><div class="ring"><button class="btn is-focus" type="button">Goals</button></div><span class="cap">focus</span></div>
+    <div class="item"><div class="ring"><button class="btn is-selected" type="button">Goals</button></div><span class="cap">selected</span></div>
+    <div class="item"><div class="ring"><button class="btn" type="button" disabled>Goals</button></div><span class="cap">disabled</span></div>
+    <div class="arrows">
+      <div class="sq"><button type="button" aria-label="Previous chapter">&#9664;</button></div>
+      <span style="font:400 14px/20px var(--taste-display);letter-spacing:.06em;color:var(--taste-ink)">Page 2 of 6</span>
+      <div class="sq"><button type="button" aria-label="Next chapter">&#9654;</button></div>
+    </div>
+  </div>
+</template>
+
+<!-- 7. CANDIDATES -->
+<template id="candidates" data-name="Surface · three wiki theme candidates compared" data-w="700">
+  <style>
+    :host { display: block; background: #141414; color: var(--taste-ink); font-family: var(--taste-sans); border: 1px solid #2a2a2e; }
+    .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; padding: 20px; }
+    .card { display: flex; flex-direction: column; overflow: hidden; border-radius: 10px; }
+    .tag { font: 600 10px/14px 'IBM Plex Mono', monospace; letter-spacing: .08em; text-transform: uppercase; margin-bottom: 6px; }
+    .card h3 { margin: 0 0 8px; font-weight: 400; font-size: 18px; line-height: 22px; }
+    .card p { margin: 0 0 12px; font-size: 12px; line-height: 18px; }
+    .foot { margin-top: auto; padding-top: 8px; font-size: 12px; }
+
+    /* Candidate A: Bronze Vault (Dark) */
+    .a-outer { border-radius: 12px; padding: 4px; background: linear-gradient(180deg, #b59583, #5b4839 55%, #34281f); border: 1px solid #1e1611; flex: 1; display: flex; }
+    .a-in { background: #000000; border-radius: 8px; padding: 14px; flex: 1; display: flex; flex-direction: column; color: #ebecd7; }
+    .a-in .tag { color: #a88979; }
+    .a-in h3 { font-family: var(--taste-display); color: #f6f6e6; letter-spacing: .05em; }
+    .a-in p { color: #c7c4b0; }
+    .a-in .foot { border-top: 1px solid #3c3026; color: #65a63b; font-family: var(--taste-display); letter-spacing: .05em; }
+
+    /* Candidate B: Sage Journal (Light) */
+    .b-outer { position: relative; border-radius: 6px; background: linear-gradient(90deg, #bdb59f 0%, #ccc4b1 14%, #d5ceb9 86%, #b4ab94 100%); border: 1px solid #756d5b; padding: 18px 16px 16px 22px; color: #26231f; flex: 1; display: flex; flex-direction: column; }
+    .b-ribbon { position: absolute; top: 0; left: 8px; width: 7px; height: 100%; background: linear-gradient(90deg, #5a3360, #945f96 52%, #b584b3 78%, #633869); }
+    .b-outer .tag { color: #6e4570; }
+    .b-outer h3 { font-family: 'IM Fell English', Georgia, serif; color: #201c17; font-size: 20px; }
+    .b-outer p { font-family: 'IM Fell English', Georgia, serif; font-size: 14px; line-height: 20px; color: #2f2a24; }
+    .b-outer .foot { border-top: 1px solid rgba(38,35,31,.25); color: #6e4570; font-family: 'IM Fell English', Georgia, serif; font-style: italic; }
+
+    /* Candidate C: Drafted Map & Scroll (Hybrid) */
+    .c-outer { border-radius: 6px; background: linear-gradient(180deg, #dcd9bc 0%, #c8c5a4 100%); border: 2px solid #594b3a; padding: 16px 14px; color: #26231f; flex: 1; display: flex; flex-direction: column; }
+    .c-outer .tag { color: #666925; }
+    .c-outer h3 { font-family: var(--taste-display); color: #2d3012; letter-spacing: .04em; }
+    .c-map { display: grid; grid-template-columns: 1fr 1fr; gap: 4px; margin: 4px 0 10px; font: 600 10px/14px 'IBM Plex Mono', monospace; }
+    .c-map div { background: #c5c2f6; border: 1.5px solid #666925; padding: 5px 6px; color: #26231f; }
+    .c-map div.hi { background: #e1e1a7; }
+    .c-outer p { font-size: 11.5px; line-height: 16px; color: #312c24; }
+    .c-outer .foot { border-top: 1px solid #666925; color: #4c5216; font: 600 11px/16px 'IBM Plex Mono', monospace; }
+  </style>
+  <div class="grid">
+    <div class="card">
+      <div class="a-outer">
+        <div class="a-in">
+          <div class="tag">Candidate A · Dark</div>
+          <h3>Bronze Vault</h3>
+          <p>Pitch reading wells framed in rounded bronze bevels with warm cream prose and phosphor-green links.</p>
+          <div class="foot">Read Entry &rarr;</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="b-outer">
+        <span class="b-ribbon" aria-hidden="true"></span>
+        <div class="tag">Candidate B · Light</div>
+        <h3>Sage Journal</h3>
+        <p>Tactile sage-cream vellum bound by a royal-plum silk bookmark ribbon and set in iron-gall ink.</p>
+        <div class="foot">Open folio &rarr;</div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="c-outer">
+        <div class="tag">Candidate C · Map</div>
+        <h3>Drafted Map</h3>
+        <div class="c-map">
+          <div>North Wing</div>
+          <div class="hi">Vault Room</div>
+          <div>East Hall</div>
+          <div>Cistern</div>
+        </div>
+        <p>Parchment floorplan ground with olive drafting rules, periwinkle room bands, and yellow highlights.</p>
+        <div class="foot">Inspect Plan &rarr;</div>
+      </div>
+    </div>
+  </div>
+</template>
+
+<!-- 8. TABLE -->
+<template id="table" data-name="Table · sortable loot ledger in bronze vault" data-w="680">
+  <style>
+    :host { display: block; background: var(--taste-ground); color: var(--taste-ink); font-family: var(--taste-sans); border: 1px solid var(--taste-bevel-lo); }
+    .wrap { padding: 20px 22px; }
+    .frame {
+      border-radius: 10px;
+      padding: 3px;
+      background: linear-gradient(180deg, #a88979 0%, #685543 52%, #3a2d23 100%);
+    }
+    table { width: 100%; border-collapse: collapse; background: #050504; border-radius: 7px; overflow: hidden; font-size: 13px; }
+    th {
+      font: 400 12px/16px var(--taste-display);
+      letter-spacing: .06em;
+      text-align: left;
+      padding: 10px 12px;
+      color: #f0f1db;
+      background: #14100d;
+      border-bottom: 1px solid var(--taste-bevel-mid);
+      cursor: pointer;
+    }
+    th.num, td.num { text-align: right; font-family: 'IBM Plex Mono', monospace; font-variant-numeric: tabular-nums; }
+    th.active { color: var(--taste-accent-hi); border-bottom-color: var(--taste-accent); }
+    td { padding: 9px 12px; border-top: 1px solid #2b231c; color: #d6d4bf; vertical-align: top; }
+    tbody tr:nth-child(even) { background: #0c0a08; }
+    tbody tr:hover { background: #19140e; }
+    a { color: var(--taste-accent); text-decoration: none; }
+    a:hover, a:focus-visible { color: var(--taste-accent-hi); text-decoration: underline; outline: none; }
+    sup a { font: 600 10px/1 'IBM Plex Mono', monospace; }
+  </style>
+  <div class="wrap">
+    <div class="frame">
+      <table>
+        <thead>
+          <tr>
+            <th>Item</th>
+            <th>Wing</th>
+            <th>Switch / Trigger</th>
+            <th class="num active">Value &#9660;</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><a href="#loot-chalice">Gilded Astrolabe</a><sup><a href="#ref-1">[1]</a></sup></td>
+            <td>Observatory Loft</td>
+            <td>Brass dial behind globe stand</td>
+            <td class="num">350g</td>
+          </tr>
+          <tr>
+            <td><a href="#loot-signet">Ivory Spyglass</a><sup><a href="#ref-1">[1]</a></sup></td>
+            <td>Dockside Office</td>
+            <td>Sliding panel beside map rack</td>
+            <td class="num">220g</td>
+          </tr>
+          <tr>
+            <td><a href="#loot-brooch">Amber Brooch</a></td>
+            <td>North Cloister</td>
+            <td>Candle sconce along west arch</td>
+            <td class="num">150g</td>
+          </tr>
+          <tr>
+            <td><a href="#loot-ring">Silver Compass</a></td>
+            <td>Lower Cistern</td>
+            <td>Wall valve above grate</td>
+            <td class="num">100g</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</template>
+
+<!-- 9. CALLOUT -->
+<template id="callout" data-name="Callout · torn-edge folio quote and occult diagram note" data-w="640">
+  <style>
+    :host { display: block; background: #120d0a; padding: 20px; }
+    .folio {
+      position: relative;
+      background:
+        radial-gradient(400px 220px at 85% 20%, #e1baa6 0%, #ccc4b1 58%, #bbb29b 100%);
+      color: var(--taste-paper-ink);
+      padding: 20px 24px 20px 34px;
+      border: 1px solid #6b614e;
+      clip-path: polygon(0% 1%, 14% 0%, 31% 1.4%, 52% 0%, 74% 1.2%, 91% 0.2%, 100% 1.5%, 99.4% 48%, 100% 98.5%, 83% 100%, 62% 98.8%, 38% 100%, 16% 98.6%, 0% 99.5%, 0.6% 52%);
+    }
+    .ribbon {
+      position: absolute; top: 0; left: 10px; width: 10px; height: 100%;
+      background: linear-gradient(90deg, #532c59, var(--taste-ribbon) 48%, #bc8cbb 78%, #623768);
+    }
+    .inner { display: grid; grid-template-columns: 1fr 122px; gap: 20px; align-items: center; }
+    .quote {
+      margin: 0 0 8px;
+      font: italic 400 17px/26px 'IM Fell English', Georgia, serif;
+      color: #211c17;
+    }
+    .attr {
+      margin: 0;
+      font: 400 12px/16px 'IBM Plex Mono', monospace;
+      color: #5b483d;
+    }
+    svg { width: 118px; height: 118px; display: block; opacity: 0.72; }
+  </style>
+  <div class="folio">
+    <span class="ribbon" aria-hidden="true"></span>
+    <div class="inner">
+      <div>
+        <p class="quote">To lift the northern grate, turn the brass lever beneath the hanging astrolabe once before the bell tolls.</p>
+        <p class="attr">Folio Entry IV · Margin note in iron-gall ink</p>
+      </div>
+      <svg viewBox="0 0 120 120" aria-hidden="true">
+        <g fill="none" stroke="#6f4d3b" stroke-width="1.3">
+          <line x1="60" y1="8" x2="60" y2="112"/>
+          <line x1="28" y1="22" x2="28" y2="104"/>
+          <line x1="92" y1="22" x2="92" y2="104"/>
+          <line x1="28" y1="36" x2="92" y2="82"/>
+          <line x1="92" y1="36" x2="28" y2="82"/>
+          <circle cx="60" cy="18" r="7" fill="#e1baa6"/>
+          <circle cx="28" cy="36" r="8" fill="#e1baa6"/>
+          <circle cx="92" cy="36" r="8" fill="#e1baa6"/>
+          <circle cx="60" cy="60" r="10" fill="#e1baa6"/>
+          <circle cx="28" cy="82" r="8" fill="#e1baa6"/>
+          <circle cx="92" cy="82" r="8" fill="#e1baa6"/>
+          <circle cx="60" cy="102" r="7" fill="#6f4d3b" opacity="0.45"/>
+          <rect x="20" y="104" width="16" height="6"/>
+          <rect x="84" y="104" width="16" height="6"/>
+        </g>
+      </svg>
+    </div>
+  </div>
+</template>
+
+<!-- 10. APPLICATION -->
+<template id="application" data-name="Application · wiki article card and navigation rail" data-w="640">
+  <style>
+    :host { display: block; background: #140f0c; color: var(--taste-ink); font-family: var(--taste-sans); }
+    .shell {
+      background: #000000;
+      border-top: 2px solid var(--taste-bevel-hi);
+      border-bottom: 2px solid var(--taste-bevel-lo);
+    }
+    .topbar {
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 10px 16px;
+      background: linear-gradient(180deg, #271e19 0%, #140f0c 100%);
+      border-bottom: 2px solid var(--taste-bevel-mid);
+    }
+    .brand { display: flex; align-items: center; gap: 9px; font: 400 15px/18px var(--taste-display); letter-spacing: .08em; color: #f6f6e6; }
+    .brand svg { width: 22px; height: 22px; }
+    .search {
+      border: 1px solid var(--taste-bevel-mid); border-radius: 6px; background: #000000; color: #b7ad9b;
+      font: 400 12px/24px var(--taste-sans); padding: 0 10px; width: 150px;
+    }
+    .body { display: grid; grid-template-columns: 164px 1fr; }
+    .rail {
+      background: #0a0806;
+      border-right: 1px solid #3c3026;
+      padding: 14px 12px;
+      font: 400 12px/22px var(--taste-display);
+      letter-spacing: .05em;
+    }
+    .rail h4 { margin: 0 0 6px; font: 600 10px/14px 'IBM Plex Mono', monospace; color: var(--taste-bevel-hi); text-transform: uppercase; letter-spacing: .08em; }
+    .rail a { display: block; color: #9c9485; text-decoration: none; padding: 2px 6px; border-radius: 4px; }
+    .rail a:hover, .rail a:focus-visible { color: var(--taste-accent-hi); outline: none; }
+    .rail a.active { color: var(--taste-accent); background: #121a0e; }
+    .article { padding: 16px 20px 18px; }
+    .article h3 {
+      margin: 0 0 10px;
+      font: 400 22px/26px var(--taste-display);
+      letter-spacing: .06em;
+      color: #f6f6e6;
+      border-bottom: 1px solid var(--taste-bevel-mid);
+      padding-bottom: 6px;
+    }
+    .glance {
+      border: 1px solid var(--taste-bevel-lo);
+      border-radius: 8px;
+      padding: 8px 12px;
+      background: #0d0a08;
+      margin-bottom: 12px;
+      font-size: 12px; line-height: 19px;
+      display: grid; grid-template-columns: 108px 1fr; gap: 2px 10px;
+    }
+    .glance dt { color: var(--taste-bevel-hi); font-family: 'IBM Plex Mono', monospace; font-size: 11px; }
+    .glance dd { margin: 0; color: var(--taste-ink); }
+    .article p { margin: 0 0 10px; font-size: 13.5px; line-height: 21px; color: #d6d4bf; }
+    .article sup a { color: var(--taste-accent); text-decoration: none; font: 600 10px/1 'IBM Plex Mono', monospace; }
+    .article sup a:hover, .article sup a:focus-visible { color: var(--taste-accent-hi); text-decoration: underline; outline: none; }
+    .footnote { border-top: 1px solid #2b231c; padding-top: 8px; margin-top: 12px; font: 400 11px/16px 'IBM Plex Mono', monospace; color: #9c9485; }
+  </style>
+  <div class="shell">
+    <div class="topbar">
+      <div class="brand">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="12" cy="12" r="9" fill="#0e1013" stroke="#a88979" stroke-width="1.6"/>
+          <circle cx="12" cy="12" r="4.5" fill="#e8c56b"/>
+          <circle cx="12" cy="12" r="2" fill="#181207"/>
+        </svg>
+        <span>Clockwork Archive</span>
+      </div>
+      <div class="search" role="search">Search chapters...</div>
+    </div>
+    <div class="body">
+      <nav class="rail" aria-label="Chapters">
+        <h4>Chapters</h4>
+        <a href="#ch-1">01 · Lantern Yard</a>
+        <a href="#ch-2" class="active">02 · Iron Wharf</a>
+        <a href="#ch-3">03 · Bell House</a>
+        <a href="#ch-4">04 · Old Vaults</a>
+      </nav>
+      <div class="article">
+        <h3>02 · Iron Wharf</h3>
+        <dl class="glance">
+          <dt>District</dt><dd>Lower Foundry Docks</dd>
+          <dt>Hidden Caches</dt><dd>4 locked bays</dd>
+        </dl>
+        <p>Descend the east ladder onto the timber catwalk and press the recessed latch beside the hoist crate to uncover the upper storage loft.<sup><a href="#ref-note">[1]</a></sup></p>
+        <div class="footnote" id="ref-note">1. Floorplan notes verified against harbor survey edition IV.</div>
+      </div>
+    </div>
+  </div>
+</template>
+
+</body>
+</html>
