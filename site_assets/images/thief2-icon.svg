@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" width="96" height="96">
+  <!-- Thief II: The Metal Age gear-eye emblem vector -->
+  <defs>
+    <radialGradient id="t2i-eye" cx="46%" cy="42%" r="56%">
+      <stop offset="0%" stop-color="#599796"/>
+      <stop offset="32%" stop-color="#095d57"/>
+      <stop offset="72%" stop-color="#014448"/>
+      <stop offset="100%" stop-color="#002224"/>
+    </radialGradient>
+    <linearGradient id="t2i-gold" x1="15%" y1="10%" x2="85%" y2="90%">
+      <stop offset="0%" stop-color="#f9da24"/>
+      <stop offset="38%" stop-color="#e7c800"/>
+      <stop offset="70%" stop-color="#c69511"/>
+      <stop offset="100%" stop-color="#834b00"/>
+    </linearGradient>
+    <linearGradient id="t2i-bar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#834b00"/>
+      <stop offset="28%" stop-color="#f9da24"/>
+      <stop offset="62%" stop-color="#c78f2c"/>
+      <stop offset="100%" stop-color="#5c3400"/>
+    </linearGradient>
+    <linearGradient id="t2i-hbar" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f9da24"/>
+      <stop offset="48%" stop-color="#c78f2c"/>
+      <stop offset="100%" stop-color="#704000"/>
+    </linearGradient>
+  </defs>
+
+  <g transform="translate(48,48)">
+    <!-- Deep emerald-teal lens behind the golden gear frame -->
+    <circle r="27" fill="url(#t2i-eye)" stroke="#001718" stroke-width="2"/>
+    <!-- Subtle specular sheen on left & right halves of the lens -->
+    <ellipse cx="-12" cy="-7" rx="6.5" ry="11" fill="#8ac4c2" opacity="0.26" transform="rotate(-14 -12 -7)"/>
+    <ellipse cx="12" cy="5" rx="4.5" ry="9" fill="#599796" opacity="0.22" transform="rotate(-10 12 5)"/>
+
+    <!-- Four diagonal cog lugs with dark rivet centers -->
+    <g fill="url(#t2i-gold)" stroke="#3d2200" stroke-width="2.2" stroke-linejoin="miter">
+      <g transform="rotate(45)">
+        <rect x="-8" y="-42.5" width="16" height="14" rx="1"/>
+        <circle cx="0" cy="-36.5" r="2.1" fill="#2b1700" stroke="none"/>
+      </g>
+      <g transform="rotate(135)">
+        <rect x="-8" y="-42.5" width="16" height="14" rx="1"/>
+        <circle cx="0" cy="-36.5" r="2.1" fill="#2b1700" stroke="none"/>
+      </g>
+      <g transform="rotate(225)">
+        <rect x="-8" y="-42.5" width="16" height="14" rx="1"/>
+        <circle cx="0" cy="-36.5" r="2.1" fill="#2b1700" stroke="none"/>
+      </g>
+      <g transform="rotate(315)">
+        <rect x="-8" y="-42.5" width="16" height="14" rx="1"/>
+        <circle cx="0" cy="-36.5" r="2.1" fill="#2b1700" stroke="none"/>
+      </g>
+    </g>
+
+    <!-- Cardinal horizontal arms (left & right, reaching edges) -->
+    <g fill="url(#t2i-hbar)" stroke="#3d2200" stroke-width="2.2" stroke-linejoin="miter">
+      <polygon points="-46,-7.5 -24,-6.5 -24,6.5 -46,7.5"/>
+      <polygon points="46,-7.5 24,-6.5 24,6.5 46,7.5"/>
+    </g>
+
+    <!-- Beveled golden circular ring -->
+    <path
+      d="M 0,-34 A 34,34 0 1,1 0,34 A 34,34 0 1,1 0,-34 Z
+         M 0,-23.5 A 23.5,23.5 0 1,0 0,23.5 A 23.5,23.5 0 1,0 0,-23.5 Z"
+      fill="url(#t2i-gold)"
+      fill-rule="evenodd"
+      stroke="#3d2200"
+      stroke-width="2.4"
+    />
+
+    <!-- Inner bright ring edge highlight -->
+    <circle r="28.6" fill="none" stroke="#f9da24" stroke-width="1.4" opacity="0.72"/>
+
+    <!-- Signature vertical bisecting bar joining north & south arms -->
+    <polygon
+      points="-7,-46 7,-46 6.2,-24 6.2,24 7,46 -7,46 -6.2,24 -6.2,-24"
+      fill="url(#t2i-bar)"
+      stroke="#3d2200"
+      stroke-width="2.2"
+      stroke-linejoin="miter"
+    />
+
+    <!-- Subtle top/bottom highlight & center ridge -->
+    <line x1="0" y1="-44" x2="0" y2="44" stroke="#fff3a8" stroke-width="1.1" opacity="0.55"/>
+
+    <!-- Cardinal arm rivets -->
+    <g fill="#2b1700">
+      <circle cx="-39" cy="0" r="1.9"/>
+      <circle cx="39" cy="0" r="1.9"/>
+      <circle cx="0" cy="-39" r="1.9"/>
+      <circle cx="0" cy="39" r="1.9"/>
+    </g>
+  </g>
+</svg>

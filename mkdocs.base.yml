@@ -11,8 +11,8 @@ theme:
   font:
     text: IBM Plex Sans
     code: IBM Plex Mono
-  favicon: images/mechanist-eye.svg
-  logo: images/mechanist-eye.svg
+  favicon: images/thief2-icon.svg
+  logo: images/thief2-icon.svg
   palette:
     - scheme: slate
       primary: black
